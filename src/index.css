@@ -1,0 +1,290 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    color: #1A1A1A;
+    background-color: #FAF5E8;
+  }
+}
+
+:root {
+  /* ==========================================================================
+     OFFICIAL LOFS GOLF CLUB DIGITAL STYLE GUIDE DESIGN TOKENS
+     ========================================================================== */
+  --color-deep-slate: #3C505C;
+  --color-primary-accent-green: #6C844C;
+  --color-canvas-sand: #F9E6BF;
+  --color-pure-white: #FFFFFF;
+  --color-charcoal-text: #1A1A1A;
+  --color-muted-olive: #5F5933;
+  --color-sage-mist: #9CACA7;
+
+  /* Primary Accent & Hover States - Deep Slate Lake Blue */
+  --theme-accent: #3C505C;
+  --theme-accent-hover: #2E3F49;
+  --theme-accent-rgb: 60, 80, 92;
+  --theme-accent-text-contrast: #FFFFFF;
+
+  /* Background Tokens */
+  --theme-primary-bg: #3C505C;
+  --theme-secondary-bg: #2E3F49;
+}
+
+.font-serif {
+  font-family: 'Cinzel', Georgia, serif;
+}
+
+.font-sans {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* ==========================================================================
+   STYLE GUIDE COMPONENT RULES & MICRO-INTERACTIONS
+   ========================================================================== */
+
+/* Top Announcement Strip */
+.top-announcement-strip {
+  background-color: #6C844C;
+  color: #FFFFFF;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+/* Primary Green CTA Button (Official Style Guide Rule)
+   Background: Fairway Green (#6C844C)
+   Text: Dark (#000000), 13px, Bold, Uppercase
+   Border Radius: 4px
+   Hover State: -2px Y-axis lift, soft green glow
+*/
+.btn-primary-green,
+.btn-lofs-primary {
+  background-color: #6C844C !important;
+  color: #000000 !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.05em !important;
+  border-radius: 4px !important;
+  min-height: 48px !important;
+  padding: 0.75rem 1.5rem !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1) !important;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(108, 132, 76, 0.3) !important;
+}
+
+.btn-primary-green:hover,
+.btn-lofs-primary:hover {
+  background-color: #5D7340 !important;
+  color: #000000 !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 20px rgba(108, 132, 76, 0.5) !important;
+}
+
+.btn-primary-green svg,
+.btn-lofs-primary svg {
+  color: #000000 !important;
+}
+
+/* Primary Deep Slate CTA Button */
+.btn-primary-blue,
+.btn-primary-slate {
+  background-color: #3C505C !important;
+  color: #FFFFFF !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.05em !important;
+  border-radius: 4px !important;
+  min-height: 48px !important;
+  padding: 0.75rem 1.5rem !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1) !important;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(60, 80, 92, 0.25) !important;
+}
+
+.btn-primary-blue:hover,
+.btn-primary-slate:hover {
+  background-color: #2E3F49 !important;
+  color: #FFFFFF !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 6px 20px rgba(60, 80, 92, 0.4) !important;
+}
+
+.btn-primary-blue svg,
+.btn-primary-slate svg {
+  color: #FFFFFF !important;
+}
+
+/* Secondary Ghost CTA
+   Background: Transparent
+   Border: 1px solid Sand Cream (#F9E6BF) on dark backdrops
+   Text: Sand Cream (#F9E6BF), 13px, Bold
+   Hover State: Sand Cream fill with dark text
+*/
+.btn-secondary-ghost {
+  background-color: transparent !important;
+  border: 1px solid #F9E6BF !important;
+  color: #F9E6BF !important;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.05em !important;
+  border-radius: 4px !important;
+  min-height: 48px !important;
+  padding: 0.75rem 1.5rem !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1) !important;
+  cursor: pointer;
+}
+
+.btn-secondary-ghost:hover {
+  background-color: #F9E6BF !important;
+  color: #1A1A1A !important;
+}
+
+/* Light Feature Card Container
+   Surface Fill: Pure White (#FFFFFF)
+   Border: 1px solid Sage Mist (#9CACA7)
+   Border Radius: 12px – 16px (14px)
+   Padding: 20px – 24px internal space
+   Elevation: Soft ambient drop-shadow
+*/
+.card-light-feature {
+  background-color: #FFFFFF !important;
+  border: 1px solid #9CACA7 !important;
+  border-radius: 14px !important;
+  padding: 1.5rem !important;
+  box-shadow: 0 4px 20px rgba(60, 80, 92, 0.06) !important;
+}
+
+/* Dark Accent Section Container
+   Surface Fill: Deep Slate Lake (#3C505C)
+   Stroke Border: 1px solid Fairway Green (#6C844C)
+   Text Treatment: Pure White headings with Sand Cream (#F9E6BF) accent body copy
+   Application: Pro shop highlights, simulator rates
+*/
+.container-dark-accent {
+  background-color: #3C505C !important;
+  border: 1px solid #6C844C !important;
+  border-radius: 14px !important;
+  padding: 1.5rem !important;
+  color: #FFFFFF !important;
+}
+
+/* Eyebrow Taglines
+   Clean Sans-Serif, 12px – 13px, Bold, ALL CAPS, +1.5px tracking
+*/
+.eyebrow-dark {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #F9E6BF;
+}
+
+.eyebrow-light {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #5F5933;
+}
+
+/* Max 1200px Grid Constraint */
+.max-w-lofs {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Standardized 16:9 Image Container with readable gradients */
+.image-aspect-16-9 {
+  aspect-ratio: 16 / 9;
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+/* LOFS Master Brand Document Callout Standard */
+.lofs-callout {
+  border-left: 3px solid #6C844C;
+  background-color: #FAF5E8;
+  padding: 1rem 1.25rem;
+  border-radius: 0 4px 4px 0;
+}
+
+/* Custom scrollbars */
+.scrollbar-thin::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.05);
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: #9CACA7;
+  border-radius: 9999px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  background: #6C844C;
+}
+
+/* 1-Click Executive PDF Print Rules */
+@media print {
+  body {
+    background: #FFFFFF !important;
+    color: #1A1A1A !important;
+    font-size: 11pt !important;
+  }
+
+  body > * {
+    visibility: hidden;
+  }
+
+  .executive-brief-modal-root,
+  .executive-brief-modal-root * {
+    visibility: visible;
+  }
+
+  .executive-brief-modal-root {
+    position: absolute !important;
+    left: 0 !important;
+    top: 0 !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+  }
+
+  .print-hide {
+    display: none !important;
+  }
+
+  .executive-brief-page {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    padding: 0.5in !important;
+    max-width: 100% !important;
+    page-break-after: always;
+    break-after: page;
+  }
+
+  .executive-brief-page:last-child {
+    page-break-after: auto;
+    break-after: auto;
+  }
+}
+
+

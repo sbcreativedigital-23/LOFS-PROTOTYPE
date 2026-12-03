@@ -1,0 +1,8 @@
+{
+  "name": "Remix - FULL LOFS SITE - LOFS Golf Club",
+  "description": "Championship parkland golf, TrackMan 4 indoor simulator suites, and premier 19th Hole Grille dining at Lakes of the Four Seasons in Crown Point, Indiana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
